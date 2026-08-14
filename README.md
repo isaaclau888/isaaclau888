@@ -8,7 +8,7 @@
 # 💫 About Me:
 **Isaac Lau | Student, Maker & Developer** </p>
 
-🎓 Education: Form 5 @ STFA Seaward Woo College, Hong Kong 🇭🇰 <br>
+🎓 Education: Form 6 @ STFA Seaward Woo College, Hong Kong 🇭🇰 <br>
 🛠️ Leadership: Co-founder of SWC DT MakerTeam (Autodesk Authorised Academic Partner) 
 ![Autodesk Partner](https://img.shields.io/badge/Autodesk%20Authorised%20Academic%20Partner-%230696D7?style=for-the-badge&logo=autodesk&logoColor=white) <br>
 💻 Interests: CAD (Fusion/Revit), Coding, and Hack Club projects. <br>
